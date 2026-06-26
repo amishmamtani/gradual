@@ -1,0 +1,230 @@
+[
+  {
+    "id": "Image 1",
+    "colors": [
+      "#109fc4",
+      "#294a69",
+      "#dba097",
+      "#5d81a8",
+      "#273752",
+      "#d2acb7"
+    ],
+    "source": "Image 1.png"
+  },
+  {
+    "id": "Image 11",
+    "colors": [
+      "#c8574c",
+      "#803b4c",
+      "#e7a275",
+      "#996377",
+      "#7c4b6e",
+      "#ba808b"
+    ],
+    "source": "Image 11.png"
+  },
+  {
+    "id": "Image 12",
+    "colors": [
+      "#da7146",
+      "#6e2f16",
+      "#949ce4",
+      "#9480ae",
+      "#7f3719",
+      "#9488c0"
+    ],
+    "source": "Image 12.png"
+  },
+  {
+    "id": "Image 13",
+    "colors": [
+      "#228aad",
+      "#1494b5",
+      "#ecac9c",
+      "#9c6a71",
+      "#28324a",
+      "#d8a8a7"
+    ],
+    "source": "Image 13.png"
+  },
+  {
+    "id": "Image 14",
+    "colors": [
+      "#bc3b3d",
+      "#233460",
+      "#ea4647",
+      "#5682b2",
+      "#543a4b",
+      "#96adc6"
+    ],
+    "source": "Image 14.png"
+  },
+  {
+    "id": "Image 15",
+    "colors": [
+      "#ec5414",
+      "#04345c",
+      "#eb803a",
+      "#6d7791",
+      "#456d9b",
+      "#ae8073"
+    ],
+    "source": "Image 15.png"
+  },
+  {
+    "id": "Image 16",
+    "colors": [
+      "#3f88ca",
+      "#215573",
+      "#549cdc",
+      "#629c76",
+      "#365d32",
+      "#a9c7ac"
+    ],
+    "source": "Image 16.png"
+  },
+  {
+    "id": "Image 17",
+    "colors": [
+      "#629bbc",
+      "#1b4466",
+      "#7aacbf",
+      "#4d839b",
+      "#3c4f34",
+      "#8bb1bb"
+    ],
+    "source": "Image 17.png"
+  },
+  {
+    "id": "Image 18",
+    "colors": [
+      "#c9431d",
+      "#1c3c74",
+      "#e0ad6e",
+      "#a1845c",
+      "#3c4b6d",
+      "#7e511a"
+    ],
+    "source": "Image 18.png"
+  },
+  {
+    "id": "Image 19",
+    "colors": [
+      "#3887be",
+      "#145c84",
+      "#97c5d8",
+      "#52909d",
+      "#2e4e31",
+      "#adccd5"
+    ],
+    "source": "Image 19.png"
+  },
+  {
+    "id": "Image 2",
+    "colors": [
+      "#c44a33",
+      "#b4442c",
+      "#9dafec",
+      "#b96368",
+      "#7a2e1e",
+      "#aca5d4"
+    ],
+    "source": "Image 2.png"
+  },
+  {
+    "id": "Image 20",
+    "colors": [
+      "#3a7fbc",
+      "#1c497a",
+      "#599cc2",
+      "#4b7892",
+      "#264451",
+      "#9dafbe"
+    ],
+    "source": "Image 20.png"
+  },
+  {
+    "id": "Image 3",
+    "colors": [
+      "#04a4dc",
+      "#044569",
+      "#f8c6d0",
+      "#8c9cbc",
+      "#056093",
+      "#ddc2d8"
+    ],
+    "source": "Image 3.png"
+  },
+  {
+    "id": "Image 4",
+    "colors": [
+      "#f44409",
+      "#af2a09",
+      "#e74934",
+      "#9f626b",
+      "#75413f",
+      "#881e10"
+    ],
+    "source": "Image 4.png"
+  },
+  {
+    "id": "Image 5",
+    "colors": [
+      "#bd613c",
+      "#653026",
+      "#e2bf80",
+      "#af7a5d",
+      "#492420",
+      "#d1be9a"
+    ],
+    "source": "Image 5.png"
+  },
+  {
+    "id": "Image 6",
+    "colors": [
+      "#ec810c",
+      "#7c3617",
+      "#f4ad2c",
+      "#7b5a49",
+      "#574737",
+      "#916007"
+    ],
+    "source": "Image 6.png"
+  },
+  {
+    "id": "Image 7",
+    "colors": [
+      "#dbc237",
+      "#3d622c",
+      "#decc77",
+      "#a3aa64",
+      "#2a5b34",
+      "#bfcdaa"
+    ],
+    "source": "Image 7.png"
+  },
+  {
+    "id": "Image 8",
+    "colors": [
+      "#dc4c44",
+      "#833d7d",
+      "#d96163",
+      "#a858a1",
+      "#9d4798",
+      "#c298b6"
+    ],
+    "source": "Image 8.png"
+  },
+  {
+    "id": "Image 9",
+    "colors": [
+      "#2891d2",
+      "#154566",
+      "#4c9cdc",
+      "#185880",
+      "#243c4c",
+      "#19527f"
+    ],
+    "source": "Image 9.png"
+  }
+]
